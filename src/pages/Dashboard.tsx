@@ -89,14 +89,9 @@ function Dashboard() {
 
             {/* Controls */}
             <div
-                style={{
-                display: "flex",
-                justifyContent: "space-between",
-                marginBottom: "16px",
-                }}
+                className="searchInput"
             >
                 <SearchBar value={search} onChange={setSearch} placeholder="search Users"/>
-                <div>Sort</div>
             </div>
 
             {/* Table */}
@@ -105,7 +100,7 @@ function Dashboard() {
             </div>
 
             {/* Pagination */}
-            <div style={{ marginTop: "4px", display: "flex", justifyContent:"flex-end" }}>
+            <div className="pagination">
                 <button
                     disabled={currentPage === 1}
                     onClick={() => setCurrentPage((p) => p - 1)}
