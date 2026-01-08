@@ -27,13 +27,19 @@ function Dashboard() {
     }, [search])
 
     if(loading) {
-        return (<div style={{ padding: "16px" }}>Loading users...</div>)
+        return (<div className="loading">Loading users...</div>)
     }
 
     if(error) {
-        return <div style={{ padding: "16px", color: "red" }}>{error}</div>
+        return <div className="error errorText"> {error} </div>
     }
 
+    if(data && data.data.length === 0) {
+        return(
+            <div className="noUserFound errorText"> No user found </div>
+        )
+    }
+    
     const handleSort = (key:Sortkey) => {
 
         if(key === sortkey) {
