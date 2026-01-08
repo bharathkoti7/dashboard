@@ -2,21 +2,15 @@ import type { UserProps } from "./UserData.types"
 
 export const UserDataList = ({data, handleSort}: UserProps) =>{
 
-    if(data && data.length === 0) {
-        return(
-            <div> No user found </div>
-        )
-    }
-
     console.log(`BKS users: ${JSON.stringify(data)}`)
     return(
         <div className="userDataContainer">
              <div className="userRow"> 
                         <div> Id </div>
-                        <div onClick={()=>handleSort("firstName")}> firstName</div>
-                        <div onClick={()=> handleSort("lastName")}> lastName</div>
-                        <div onClick={()=> handleSort("email")}> email</div>
-                        <div onClick={()=>handleSort("age")}> age</div>
+                        <div onClick={()=>handleSort("firstName")}> FirstName</div>
+                        <div onClick={()=> handleSort("lastName")}> LastName</div>
+                        <div onClick={()=> handleSort("email")}> Email</div>
+                        <div onClick={()=>handleSort("age")}> Age</div>
                         <div > birthDate</div>
             </div>
             {
