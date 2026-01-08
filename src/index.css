@@ -4,6 +4,83 @@
   padding: 0px;
 }
 
+
+.appLayout {
+  display: flex;
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+.sidebar {
+  width: 240px;
+  background: #111827;
+  color: white;
+  padding: 20px;
+}
+
+.mainContent {
+  flex: 1;
+  padding: 24px;
+}
+
+.profileSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.appTitle {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.profileCard {
+  background: #1f2933;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #3b82f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.profileName {
+  font-weight: 600;
+}
+
+.profileEmail {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.loginBtn, .logoutBtn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.loginBtn {
+  background: #3b82f6;
+  color: white;
+}
+
+.logoutBtn {
+  background: #ef4444;
+  color: white;
+}
+
+
 .dashboard {
   max-width: 1000px;
   margin: 40px auto;
@@ -12,6 +89,33 @@
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
   font-family: system-ui, sans-serif;
+}
+
+.loading {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  color: black;
+  font-size: x-large;
+  font-weight: bold;
+}
+
+.errorText {
+   text-align: center;
+   color: #ef4444;
+   padding: 5px;
+   font-weight: bold;
+}
+
+.noUserFound {
+   width: 400px;
+   margin: 0 auto;
+}
+
+.error {
+  display: grid;
+  place-items: center;
+  height: 100vh;
 }
 
 .userDataContainer {
@@ -70,7 +174,6 @@
   max-width: 300px;
   padding: 8px 10px;
   margin-bottom: 16px;
-  border: 1px solid #d1d5db;
   border-radius: 6px;
   font-size: 14px;
 }
@@ -97,3 +200,6 @@
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+
+
