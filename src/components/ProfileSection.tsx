@@ -1,4 +1,3 @@
-import { useState } from "react";
 import type { User } from "../App.types";
 
 export const ProfileSection = ({user, setUser} : {user:User | null, setUser:any}) => {

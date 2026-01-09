@@ -98,7 +98,7 @@
   color: black;
   font-size: x-large;
   font-weight: bold;
-}
+  }
 
 .errorText {
    text-align: center;
@@ -201,5 +201,30 @@
   cursor: not-allowed;
 }
 
+.dayDisplay {
+  margin: 0 auto;
+  color: black;
+  font-size: x-large;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+}
 
+
+
+/** TopBar - start **/
+
+.topBar {
+  position: fixed;
+  top:10px;
+  right: 20px;
+  background: ghostwhite;
+  color: #111827;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  z-index: 1000;
+}
+
+/** TopBar - End **/
 
