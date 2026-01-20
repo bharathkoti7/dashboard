@@ -19,15 +19,21 @@ function processResult(result:any) : ServerData {
     return res;
 }
 
-export const fetchUsers = async (limit:number = 200)=>{
+export const fetchUsers = async (id?:string)=>{
 
-    const response = await fetch(`${BASE_URL}/users?limit=${limit}`)
+    const url = id ? `${BASE_URL}/users/${id}` : `${BASE_URL}/users`
+
+    const response = await fetch(url)
 
     if(!response.ok) {
-        throw new Error("Failed to fetch Users")
+        throw new Error("Failed to fetch Users")    
     }
     const result = await response.json();
 
-    console.log(`BKS res: ${JSON.stringify(result.total)}`)
+    console.log(`BKS res: ${JSON.stringify(result)}`)
+    
+    if(id) {
+        return result;
+    }
     return processResult(result);
 }

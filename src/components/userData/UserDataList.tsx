@@ -1,4 +1,5 @@
 import type { UserProps } from "./UserData.types"
+import { Link } from "react-router-dom"
 
 export const UserDataList = ({data, handleSort}: UserProps) =>{
 
@@ -16,14 +17,14 @@ export const UserDataList = ({data, handleSort}: UserProps) =>{
             {
                 data?.map((item)=>{
                     return (
-                    <div className="userRow"> 
+                    <Link to={"/user/"+item.id} className="userRow" key={item.id} > 
                         <div> {item.id}</div>
                         <div> {item.firstName}</div>
                         <div> {item.lastName}</div>
                         <div> {item.email}</div>
                         <div> {item.age}</div>
                         <div> {item.birthDate}</div>
-                    </div>)
+                    </Link>)
                 })
             }
         </div>

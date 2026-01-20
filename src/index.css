@@ -126,6 +126,7 @@
   display: grid;
   grid-template-columns: 60px 150px 150px 300px 60px 100px;
   align-items: center;
+  text-decoration: none;
 }
 
 .userRow > div {
@@ -227,4 +228,85 @@
 }
 
 /** TopBar - End **/
+
+
+
+/** moreInfoCard - start**/
+
+.moreInfoCard {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 24px;
+
+  display: flex;
+  gap: 24px;
+
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  animation: fadeInUp 0.4s ease-out;
+}
+
+/* Left side info */
+.infoSection {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.infoSection div {
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.infoSection span {
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Right side image */
+.imageSection {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imageSection img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #e5e7eb;
+}
+
+
+.backBtn {
+  background: none;
+  border: none;
+  color: black;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.backBtn:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/** MoreInfoCard - end **/
 

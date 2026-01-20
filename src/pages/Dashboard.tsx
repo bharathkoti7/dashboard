@@ -22,7 +22,7 @@ function Dashboard() {
 
     useEffect(()=>{
         const timer = setTimeout(()=>setDebouncedSearch(search), 300)
-
+            
         return ()=> clearTimeout(timer);
     }, [search])
 

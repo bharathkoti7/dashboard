@@ -1,16 +1,16 @@
 import type { User } from "../App.types";
+import {dummyUser} from "../App.types"
 
 export const ProfileSection = ({user, setUser} : {user:User | null, setUser:any}) => {
 
   const handleLogin = () => {
     // fake login for now
-    setUser({
-      name: "Bharath",
-      email: "bharathkoti7@gmail.com",
-    });
+    sessionStorage.setItem("accountUser", JSON.stringify(dummyUser))
+    setUser(dummyUser);
   };
 
   const handleLogout = () => {
+    sessionStorage.removeItem("accountUser")
     setUser(null);
   };
 
